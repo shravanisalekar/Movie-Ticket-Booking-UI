@@ -25,6 +25,32 @@ Tools Used
 
 Design Screenshots
 
+### 1. Movie Selection and Seat Booking
+![Movie Selection](IMG_20261201_130735.jpg)
+
+### 2. Seat Selection Interface
+![Seat Selection](IMG_20261201_130754.jpg)
+
+### 3. Payment Interface
+![Payment Screen](IMG_20261201_130808.jpg)
+
+### 4. Booking Confirmation
+![Booking Confirmation](IMG_20261201_130829.jpg)
+### 5. Digital Movie Ticket
+![Digital Ticket](IMG_20261201_130841.jpg)
+
+### 6. Booking Reminders
+![Booking Reminder](IMG_20261201_130901.jpg)
+
+### 7. Additional Movie Booking Screens
+![Additional Screen](IMG_20261201_130914.jpg)
+
+### 8. Additional Seat Selection
+![Seat Selection](IMG_20261201_130926.jpg)
+
+### 9. Additional Booking Screen
+![Booking Screen](IMG_20261201_130952.jpg)
+
 This repository contains screenshots of the prototype, demonstrating its different screens and booking workflow.
 
 Figma Prototype
